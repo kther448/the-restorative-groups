@@ -1,11 +1,10 @@
 # The Restorative Groups
 
-Static multi-page website for Greater Boston. Deploy the repository root with any static host (no build command). Local preview: `python -m http.server 8000`.
+Static multilingual website for Greater Boston. English at the root, Haitian Creole at /ht/ and Spanish at /es/. Each language has 17 independent HTML pages, including all nine services. No custom backend, database, payment system, user account or dashboard. Deploy the repository root on a static host (no build command). Local preview: `python -m http.server 8000`.
 
 ## Before launch
-- Replace assets/logo.png with the original high-resolution transparent PNG if desired; initial asset is a reduced-color optimized copy of the supplied logo.
-- Confirm every service description, operating coverage, fees, legal business name, licenses and adult foster care provider status with the owner. No unverified approvals or insurance claims are included.
-- Create three Zoho Forms (service request, referral, general inquiry), enable HTTPS public links, and paste links in assets/config.js. Configure the service field alias and exact dropdown names to match services. Test prefill, notifications, consent, accessibility and mobile embedding. The unconfigured page intentionally does not collect or pretend to submit requests.
-- Add verified phone, address, business email and hours to contact and footer. Confirm privacy notice with owner and counsel as appropriate, especially for regulated or sensitive data; never collect medical records through general forms.
-- Connect the purchased domain through the chosen static host, enable HTTPS, add canonical URLs and sitemap once domain is known. Test all links and forms on production.
-- Website is English only for now; add translated content if approved.
+- Confirm all service descriptions, availability, fees, coverage, licenses and adult foster care provider status with the business owner. No unverified approvals or coverage claims are included.
+- Configure published HTTPS Zoho Forms links in assets/config.js. Existing keys service, referral, general and serviceAlias remain supported. To add native-language forms, configure `window.RG_FORMS.localized = { ht: { service: "...", referral: "...", general: "...", serviceAlias: "..." }, es: { service: "...", referral: "...", general: "...", serviceAlias: "..." } };` with the actual URLs and field aliases. Use the exact translated dropdown names on localized forms; English forms use stable English service names. The language switch retains the service/referral selection. When forms are not configured the page intentionally does not accept submissions. Confirm all notifications, consent, data handling, language and prefill settings before launch.
+- Add verified contact details, hours and official domain. Review Haitian Creole and Spanish content with fluent reviewers, especially regulated service descriptions. Review privacy and accessibility with the owner and qualified professionals where appropriate. No sensitive records should be collected by general forms.
+- Add final absolute canonical and hreflang URLs and sitemap after the official domain is connected. Test all pages, mobile layout and embedded forms in real browsers.
+- Existing optimized supplied PNG logo is retained; replace with original higher-resolution PNG if desired. No artificial or unapproved client photography used.
