@@ -1,0 +1,28 @@
+/* Mission-first homepage, inspired by the supplied forest-green and gold brand flyer. */
+.home-mission{background:#104330;color:#fffdf5;border-bottom:3px solid #d3a348;position:relative;overflow:hidden}
+.home-mission .wrap{position:relative;padding-block:29px 30px}
+.home-mission .mission-copy{max-width:790px;position:relative;z-index:1}
+.home-mission .mission-kicker{font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#f4ce79;margin:0 0 7px}
+.home-mission h1{color:#fffdf5;font-size:clamp(30px,3.5vw,43px);line-height:1.13;margin:0 0 9px}
+.home-mission .mission-text{font-size:17px;line-height:1.55;max-width:720px;margin:0;color:#f2f5ed}
+.home-mission .mission-mark{position:absolute;right:32px;top:0;width:240px;height:100%;opacity:.13;pointer-events:none;color:#d8e9b9}
+.home-services{background:#f7f5eb;border:0;padding-block:24px 28px}
+.home-services .service-opening{margin-bottom:15px}
+.home-services .service-opening h2{color:#104330;font-size:clamp(25px,3vw,34px);margin:0;letter-spacing:-.035em}
+.home-services .directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.home-services .directory li{display:flex;min-width:0}
+.home-services .directory-card{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:5px;background:#fffefa;border:1px solid #d5ddce;border-radius:4px;text-decoration:none;padding:14px 15px;min-width:0;min-height:110px}
+.home-services .directory-card:hover,.home-services .directory-card:focus-within{border-color:#33704c}
+.home-services a.directory-card:hover h3{text-decoration:underline;text-underline-offset:3px}
+.home-services .directory-icon{display:flex;align-items:center;color:#236044;height:29px;margin-bottom:2px}
+.home-services .directory-icon svg{width:26px;height:26px}
+.home-services .directory-card h3{color:#104330;font-size:16px;line-height:1.25;margin:0;letter-spacing:-.01em;overflow-wrap:anywhere}
+.home-services .directory-card p{font-size:13px;line-height:1.4;color:#4d6254;margin:0;overflow-wrap:anywhere}
+.home-services .directory-card .housing-links{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;line-height:1.4;margin-top:1px}
+.home-services .housing-links a{color:#174b36;text-decoration:underline;text-underline-offset:3px}
+.home-services .directory-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:17px}
+.home-services .directory-actions .button{background:#174b36;border-color:#174b36}
+.home-services .directory-actions .button:hover{background:#103c2c}
+@media(max-width:900px){.home-mission .wrap{padding-block:23px 24px}.home-mission .mission-mark{right:10px;width:160px}.home-services .directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.home-mission .wrap{padding-block:19px 20px}.home-mission .mission-kicker{font-size:11px;letter-spacing:.045em;margin-bottom:6px}.home-mission h1{font-size:29px;margin-bottom:7px}.home-mission .mission-text{font-size:15px;line-height:1.45}.home-mission .mission-mark{width:128px;opacity:.09}.home-services{padding-block:18px 22px}.home-services .service-opening{margin-bottom:12px}.home-services .service-opening h2{font-size:26px}.home-services .directory{gap:8px}.home-services .directory-card{padding:10px 11px;min-height:96px;gap:4px}.home-services .directory-card h3{font-size:14px}.home-services .directory-card p,.home-services .directory-card .housing-links{font-size:12px}.home-services .directory-icon{height:24px;margin-bottom:0}.home-services .directory-icon svg{width:23px;height:23px}.home-services .directory-actions .button{width:100%}}
+@media(max-width:340px){.home-services .directory{grid-template-columns:1fr}}
