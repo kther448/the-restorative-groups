@@ -59,3 +59,8 @@
 .home-story .story-copy{max-width:800px}
 @media(max-width:900px){.home-ecosystem{--photo-size:clamp(280px,42vw,380px)}.home-ecosystem .hero-content{min-height:var(--photo-size);padding-right:calc(var(--photo-size) + 22px)}.home-ecosystem h1{font-size:clamp(32px,4.7vw,46px)}}
 @media(max-width:620px){.home-ecosystem{--photo-size:min(100vw,320px)}.home-ecosystem::before{inset:0 0 auto;width:100%;height:var(--photo-size);background:url("ecosystem-original.png") center / contain no-repeat}.home-ecosystem .hero-content{min-height:0;padding:calc(var(--photo-size) + 20px) 18px 25px}.home-ecosystem .hero-message{max-width:100%}.home-ecosystem h1{font-size:clamp(32px,8vw,41px)}}
+
+/* Keep the live homepage readable while the original binary asset is uploaded. */
+.home-ecosystem:not(.has-ecosystem-photo)::before{display:none}
+.home-ecosystem:not(.has-ecosystem-photo) .hero-content{min-height:280px;padding:48px 32px}
+@media(max-width:620px){.home-ecosystem:not(.has-ecosystem-photo) .hero-content{min-height:0;padding:30px 18px}}
