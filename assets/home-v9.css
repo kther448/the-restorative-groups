@@ -64,3 +64,29 @@
 .home-ecosystem:not(.has-ecosystem-photo)::before{display:none}
 .home-ecosystem:not(.has-ecosystem-photo) .hero-content{min-height:280px;padding:48px 32px}
 @media(max-width:620px){.home-ecosystem:not(.has-ecosystem-photo) .hero-content{min-height:0;padding:30px 18px}}
+
+/* V10 homepage: solid green sections, untouched original photograph. */
+.home-ecosystem{background:#12432e;border-bottom-color:#80a66d}
+.home-ecosystem .hero-eyebrow{color:#cee4b7}
+.home-ecosystem .hero-tagline{color:#e9f3df}
+.home-ecosystem .hero-actions .button{background:#dcebd0;border-color:#dcebd0;color:#123e2b}
+.home-ecosystem .hero-actions .button:hover{background:#c9dfb8}
+.home-ecosystem .hero-actions .hero-secondary{background:transparent;color:#f2faed;border-color:#a9cba0}
+.home-ecosystem .hero-actions .hero-secondary:hover{background:#256342}
+.home-mission-v8{background:#276647;border-color:#20563b}
+.home-mission-v8 h2{color:#fff}
+.home-mission-v8 h2::after{background:#c1d9a8}
+.home-mission-v8 p{color:#edf6e6}
+.home-services{background:#dcebd7}
+.home-services .service-opening h2{color:#12432e}
+.home-services .directory-card{background:#eef6e9;border-color:#a9c8a4}
+.home-services .directory-card:hover,.home-services .directory-card:focus-within{background:#e1efdb;border-color:#267247}
+.home-services .directory-icon{color:#267247}
+.home-services .directory-card h3{color:#12432e}
+.home-services .directory-card p{color:#3c5b49}
+.home-services .housing-links a{color:#175633}
+.home-story{background:#cfe3c7;border-color:#b0ccac}
+.home-story .story-label{color:#20643f}
+.home-story .story-copy{color:#254a34}
+.home-story .text-link{color:#175633}
+.home-ecosystem a:focus-visible{outline-color:#f1cf86}
