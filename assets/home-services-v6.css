@@ -1,0 +1,39 @@
+/* Homepage only — preserve the institutional site styles. */
+.home-services { background: var(--soft); border-bottom: 1px solid var(--line); padding-block: 30px 34px; }
+.home-services .service-opening { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 21px; }
+.home-services .kicker { margin-bottom: 7px; font-size: 13px; }
+.home-services h1 { font-size: clamp(30px, 3.3vw, 43px); line-height: 1.13; margin: 0 0 8px; }
+.home-services .intro { font-size: 16px; line-height: 1.5; margin: 0; max-width: 740px; }
+.home-services .directory { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.home-services .directory li { min-width: 0; display: flex; }
+.home-services .directory-card { display: flex; flex-direction: column; align-items: flex-start; flex: 1; gap: 6px; min-width: 0; padding: 17px 18px 16px; background: #fff; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; }
+.home-services .directory-card:hover { border-color: var(--green); }
+.home-services .directory-card:hover h2 { text-decoration: underline; text-underline-offset: 3px; }
+.home-services .directory-icon { display: flex; align-items: center; justify-content: center; width: 29px; height: 29px; color: var(--green); margin-bottom: 2px; }
+.home-services .directory-icon svg { width: 25px; height: 25px; }
+.home-services .directory-card h2 { color: var(--deep); font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -.015em; margin: 0; overflow-wrap: anywhere; }
+.home-services .directory-card p { color: var(--muted); font-size: 14px; line-height: 1.42; margin: 0; overflow-wrap: anywhere; }
+.home-services .directory-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 18px; margin-top: 20px; }
+.home-services .directory-actions .button { border-radius: 3px; }
+@media(max-width: 900px) {
+  .home-services { padding-block: 24px 28px; }
+  .home-services .directory { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .home-services .service-opening { margin-bottom: 17px; }
+}
+@media(max-width: 560px) {
+  .home-services { padding-block: 18px 24px; }
+  .home-services .service-opening { display: block; margin-bottom: 15px; }
+  .home-services .kicker { font-size: 12px; margin-bottom: 5px; }
+  .home-services h1 { font-size: 29px; margin-bottom: 7px; }
+  .home-services .intro { font-size: 14px; line-height: 1.45; }
+  .home-services .directory { gap: 8px; }
+  .home-services .directory-card { padding: 12px 11px; gap: 5px; }
+  .home-services .directory-icon { width: 25px; height: 25px; margin-bottom: 0; }
+  .home-services .directory-icon svg { width: 22px; height: 22px; }
+  .home-services .directory-card h2 { font-size: 15px; }
+  .home-services .directory-card p { font-size: 13px; line-height: 1.4; }
+  .home-services .directory-actions .button { width: 100%; }
+}
+@media(max-width: 340px) {
+  .home-services .directory { grid-template-columns: 1fr; }
+}
